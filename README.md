@@ -43,6 +43,10 @@ flowchart LR
     C --> D[Test]
     D --> P([passes]) --> E[Keep the evidence]
     D --> F([fails]) --> A
+    classDef pass stroke:#3fb950,stroke-width:2px,color:#3fb950
+    classDef fail stroke:#f85149,stroke-width:2px,color:#f85149
+    class P pass
+    class F fail
 ```
 
 AI writes a lot of my first drafts. None of it ships without going through this loop.
