@@ -40,8 +40,6 @@
 
 **[call me maybe](https://github.com/ThiagoCh1/42-call-me-maybe)**: function calling with a 0.6B language model. Constrained decoding blocks every token that would break the format, so the output is always valid JSON that follows the function schema.
 
-**[Codexion](https://github.com/ThiagoCh1/42-codexion)**: a concurrency simulation in C, where every coder is a thread competing for shared dongles. FIFO or earliest-deadline-first queues decide who goes next, with no deadlocks and no polling.
-
 <details>
 <summary><b>42 Porto track</b></summary>
 
