@@ -38,6 +38,8 @@
 
 **[Hot Shelf](https://github.com/ThiagoCh1/hot-shelf)**: an AI vision agent that scores fresh produce displays from store cameras and flags when to restock. First place at the AI @Retail Hackathon, SONAE × 42 Porto (team project).
 
+**[call me maybe](https://github.com/ThiagoCh1/42-call-me-maybe)**: function calling with a 0.6B language model. Constrained decoding blocks every token that would break the format, so the output is always valid JSON that follows the function schema.
+
 <details>
 <summary><b>42 Porto track</b></summary>
 
@@ -50,6 +52,7 @@
 | [get_next_line](https://github.com/ThiagoCh1/42-get-next-line) | Reading a file line by line from a file descriptor |
 | [push_swap](https://github.com/ThiagoCh1/42-push-swap) | Sorting two stacks with a limited instruction set, in as few moves as possible |
 | [A-Maze-ing](https://github.com/ThiagoCh1/42-a-maze-ing) | A maze generator packaged as a pip-installable Python library, with an interactive terminal view (pair project) |
+| [call me maybe](https://github.com/ThiagoCh1/42-call-me-maybe) | Turning natural language into typed function calls with a small LLM and constrained decoding |
 
 </details>
 
