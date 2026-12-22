@@ -34,23 +34,6 @@
 | **Workflow** | Git · GitHub Copilot · AI agents |
 | **Data** | Power BI (DAX, Power Query) |
 
-## How I build with AI
-
-```mermaid
-flowchart LR
-    A[Predict what it should do] --> B[Generate with AI]
-    B --> C[Read every line]
-    C --> D[Test]
-    D --> P([passes]) --> E[Keep the evidence]
-    D --> F([fails]) --> A
-    classDef pass stroke:#3fb950,stroke-width:2px,color:#3fb950
-    classDef fail stroke:#f85149,stroke-width:2px,color:#f85149
-    class P pass
-    class F fail
-```
-
-AI writes a lot of my first drafts. None of it ships without going through this loop.
-
 ## Featured
 
 **[Hot Shelf](https://github.com/ThiagoCh1/hot-shelf)**: an AI vision agent that scores fresh produce displays from store cameras and flags when to restock. First place at the AI @Retail Hackathon, SONAE × 42 Porto (team project).
