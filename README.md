@@ -41,8 +41,8 @@ flowchart LR
     A[Predict what it should do] --> B[Generate with AI]
     B --> C[Read every line]
     C --> D[Test]
-    D -->|passes| E[Keep the evidence]
-    D -->|fails| A
+    D --> P([passes]) --> E[Keep the evidence]
+    D --> F([fails]) --> A
 ```
 
 AI writes a lot of my first drafts. None of it ships without going through this loop.
